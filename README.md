@@ -2,7 +2,7 @@
 
 **X API · Twitter API · tweet search with X search operators · tweet replies and quotes · Twitter followers · X trends · X lists and communities.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-x-twitter-api) X (Twitter) API: 20 live endpoints behind one API key, pay per call from $0.0001. No X (Twitter) login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-x-twitter-api) X (Twitter) API: 23 live endpoints behind one API key, pay per call from $0.0001. No X (Twitter) login, no cookies and no browser, so there is no account to get blocked.
 
 [Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-x-twitter-api) · [All X (Twitter) endpoints](https://okdata.online/apis/x/?src=gh-x-twitter-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-x-twitter-api)
 
@@ -30,6 +30,9 @@ Examples for the [okdata](https://okdata.online/?src=gh-x-twitter-api) X (Twitte
 | [X community profile](https://okdata.online/apis/x/communities/get/?src=gh-x-twitter-api) | A community by ID: name, description, member count, when it was created, and under ext its moderators, how people join and its topic. | $0.0004 a call | `GET /v1/x/communities/get` |
 | [X community posts](https://okdata.online/apis/x/communities/posts/list/?src=gh-x-twitter-api) | Posts in a community, newest first, 20 a page: text, author, time posted, views, likes and reposts. | $0.0003 per item (at least $0.0003) | `GET /v1/x/communities/posts/list` |
 | [X community members](https://okdata.online/apis/x/communities/members/list/?src=gh-x-twitter-api) | The accounts that have joined a community, 20 a page: handle, name, bio, followers and verification. | $0.0004 per item (at least $0.0004) | `GET /v1/x/communities/members/list` |
+| [X video transcript](https://okdata.online/apis/x/posts/transcript/get/?src=gh-x-twitter-api) | What is said in the video in an X post, by post ID or link: the whole text and timed segments, transcribed from the video's sound by speech recognition. Videos up to 30 minutes; longer ones are refused before anything is charged for recognition. Asking again for the same video returns the transcript already made. | $0.042 a call | `GET /v1/x/posts/transcript/get` |
+| [X account media posts](https://okdata.online/apis/x/users/media/list/?src=gh-x-twitter-api) | An X account's posts with photos or videos (its Media tab), newest first, about 20 a page: text, pictures or video cover, views, likes, replies, reposts, quotes, bookmarks and publish time; ext has the video link and length. | $0.002 a call | `GET /v1/x/users/media/list` |
+| [X account replies](https://okdata.online/apis/x/users/replies/list/?src=gh-x-twitter-api) | The replies an X account has posted (its Replies tab), newest first, about 20 a page: text, views, likes, replies, reposts, quotes, bookmarks and publish time; ext has the conversation it replied in. | $0.002 a call | `GET /v1/x/users/replies/list` |
 
 ## Quick start
 
@@ -111,7 +114,7 @@ Then ask in plain words, for example "X post search: "claude code" lang:zh". The
 
 **推特数据 API · X 帖子搜索 · 推文详情和回复 · 推特账号和粉丝 · X 趋势 · X 列表和社群。**
 
-okdata 的X（推特）接口示例：20 个接口在线可用，一个 API Key 调用，按次计费（$0.0001 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/x/?src=gh-x-twitter-api · 注册：https://okdata.online/zh/signup/?src=gh-x-twitter-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-x-twitter-api
+okdata 的X（推特）接口示例：23 个接口在线可用，一个 API Key 调用，按次计费（$0.0001 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/x/?src=gh-x-twitter-api · 注册：https://okdata.online/zh/signup/?src=gh-x-twitter-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-x-twitter-api
 
 ## License
 
